@@ -75,8 +75,9 @@ rmpp-studio.cmd              # Windows; elsewhere: python3 rmpp-studio.pyw
 On first start a **connection dialog** asks how to reach the Paper Pro (later: **Connection...** or Tablet > Connection): pick a profile from `~/.ssh/config` (ones that look like a Paper Pro first), or enter host / port / user / key directly (**USB cable** fills in 10.11.99.1). **Set up key login** creates a key (`~/.ssh/id_ed25519_rmpp_studio`) and appends it to the Paper Pro's `authorized_keys`; the root password is typed into ssh's own console window, never into rmpp-studio. **Test connection** checks SSH, rmpp-preload and the add-on.
 
 The installed app needs only Windows' own OpenSSH client (`ssh` with a key for the Paper Pro in `~/.ssh`) and, for MP4,
-ffmpeg (`winget install Gyan.FFmpeg`). **Tablet > Install / update rmpp-remote on the tablet** copies the bundled
-Paper Pro add-on and tool and restarts xochitl (it refuses after 3 restarts in 10 minutes). User files go to
+ffmpeg (`winget install Gyan.FFmpeg`). **Tablet > Install / update rmpp-remote on the tablet** installs or
+upgrades the Vellum package, or copies the bundled files when there is no such package on the Paper Pro
+([above](#without-rmpp-setup)). User files go to
 `Documents\rmpp-studio` (`recordings`, `out`, `tutorials`, with the example tutorial copied there on first start).
 
 Build the installer (Python with Pillow + PySide6 + PyInstaller, Inno Setup 6, Paper Pro binaries from `./build.sh`):

@@ -62,7 +62,7 @@ screen capture: [docs/capture.md](docs/capture.md).
 ## Build
 
 Building the Paper Pro part, the app and the installers, and the development install:
-[docs/install.md](docs/install.md#rmpp-remote-by-hand-development).
+[docs/install.md](docs/install.md#build-and-install-by-hand).
 
 ## Safety notes
 
